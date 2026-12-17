@@ -1,0 +1,32 @@
+Features
+Add, view, update, and delete classroom resources.
+Register students.
+Issue resources to students.
+Record resource returns.
+Prevent issuing unavailable resources.
+Track due dates and overdue resources.
+Search resources by title, category, or subject.
+View borrowing history.
+Generate CSV reports.
+Store records locally using JSON.
+
+1. Project Structure
+Classroom_Resource_Manager/
+│
+├── data/
+│   ├── resources.json
+│   ├── students.json
+│   └── issue_records.json
+│
+├── reports/
+│   └── .gitkeep
+│
+├── resource_manager/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── manager.py
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
