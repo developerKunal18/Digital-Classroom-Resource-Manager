@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Ignore classroom records
+data/*.json
+
+# Keep the reports folder
+reports/*
+!reports/.gitkeep
